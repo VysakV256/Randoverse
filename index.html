@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Randoverse | Awaken Creativity</title>
+    <meta name="description" content="Load your passions into the randomality engine to synthesize new creative explorations.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blob-bg blob-1"></div>
+    <div class="blob-bg blob-2"></div>
+    <div class="blob-bg blob-3"></div>
+    <div class="noise-overlay"></div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <h1 class="logo">Rando<span class="gradient-text">verse</span></h1>
+            <p class="subtitle">Synthesize your passions into unexplored dimensions.</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-group">
+                <input type="text" id="interestInput" placeholder="Enter an interest (e.g. quantum physics, synthwave...)" autocomplete="off" />
+                <button id="addBtn" aria-label="Add Interest">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+            </div>
+            <div id="tagsContainer" class="tags-container"></div>
+            
+            <button id="generateBtn" class="primary-btn" disabled>
+                <div class="btn-content">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                    <span>Initialize Engine</span>
+                </div>
+                <div class="loader"></div>
+            </button>
+        </section>
+
+        <section id="resultsSection" class="results-section hidden">
+            <h2 class="results-heading">Your Creative Vector</h2>
+            <div id="resultCard" class="result-card">
+                <!-- Engine output injected here -->
+            </div>
+            <button id="resetBtn" class="secondary-btn">Restrat Simulation</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
